@@ -1,0 +1,10 @@
+ticker,pair,mean_diff,t_stat,p_value,nw_t_stat,nw_p_value,n_obs,nw_lag,significant_5pct,nw_significant_5pct
+SPY,Pair1_B_vs_A,6.3e-05,0.6726,0.2507,0.7385,0.2302,791,6,False,False
+SPY,Pair2_C_vs_A,9.5e-05,0.4332,0.3325,0.4679,0.32,791,6,False,False
+SPY,Pair3_C_vs_B,3.2e-05,0.1422,0.4435,0.1524,0.4394,791,6,False,False
+QQQ,Pair1_B_vs_A,-0.000162,-0.8131,0.7918,-0.8397,0.7993,791,6,False,False
+QQQ,Pair2_C_vs_A,0.000237,0.7659,0.222,0.7908,0.2147,791,6,False,False
+QQQ,Pair3_C_vs_B,0.000399,1.334,0.0913,1.3706,0.0854,791,6,False,False
+DIA,Pair1_B_vs_A,5.5e-05,0.4891,0.3125,0.5046,0.307,791,6,False,False
+DIA,Pair2_C_vs_A,0.000275,1.2394,0.1078,1.3428,0.0899,791,6,False,False
+DIA,Pair3_C_vs_B,0.00022,0.9467,0.172,1.039,0.1496,791,6,False,False

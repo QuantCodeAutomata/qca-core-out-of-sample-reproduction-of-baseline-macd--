@@ -1,0 +1,7 @@
+ticker,strategy,diagnostic_lambda,published_lambda,match
+SPY,B,0.84,0.9,False
+SPY,C,0.9,0.88,False
+QQQ,B,0.86,0.84,False
+QQQ,C,0.82,0.98,False
+DIA,B,0.94,0.92,False
+DIA,C,0.8,0.86,False

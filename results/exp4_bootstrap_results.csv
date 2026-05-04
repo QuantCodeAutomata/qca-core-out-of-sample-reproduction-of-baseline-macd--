@@ -1,0 +1,10 @@
+label,obs_mean,p_value,significant_5pct,n_obs
+SPY_Pair1_B_vs_A,6.3e-05,0.254,False,791
+SPY_Pair2_C_vs_A,9.5e-05,0.321,False,791
+SPY_Pair3_C_vs_B,3.2e-05,0.424,False,791
+QQQ_Pair1_B_vs_A,-0.000162,0.814,False,791
+QQQ_Pair2_C_vs_A,0.000237,0.212,False,791
+QQQ_Pair3_C_vs_B,0.000399,0.075,False,791
+DIA_Pair1_B_vs_A,5.5e-05,0.323,False,791
+DIA_Pair2_C_vs_A,0.000275,0.106,False,791
+DIA_Pair3_C_vs_B,0.00022,0.163,False,791

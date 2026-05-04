@@ -1,0 +1,16 @@
+ticker,strategy,final_equity,total_pnl,n_trades,n_wins,n_losses,win_ratio,pnl_ratio,expectancy,sharpe,max_drawdown,has_open_position,config_label,n,sigma_mode,include_current_day,lambda,period,distance_to_paper
+SPY,C_N20_sigmarollin_excl,119136.9,19136.9,15,10,5,0.6667,1.1038,1398.95,0.626,-12.46,True,N20_sigmarollin_excl,20,rolling_range_std,False,0.88,test,18.0
+SPY,C_N20_sigmarollin_incl,120691.27,20691.27,15,10,5,0.6667,1.5674,1487.81,0.6935,-8.99,True,N20_sigmarollin_incl,20,rolling_range_std,True,0.88,test,18.0
+SPY,C_N26_sigmarollin_incl,140088.36,40088.36,16,14,2,0.875,1.8024,2434.4,0.932,-13.71,True,N26_sigmarollin_incl,26,rolling_range_std,True,0.88,test,20.0
+SPY,C_N26_sigmarollin_excl,129653.67,29653.67,16,12,4,0.75,1.7165,1833.32,0.7305,-14.57,True,N26_sigmarollin_excl,26,rolling_range_std,False,0.88,test,20.0
+SPY,C_N26_sigmanormal_incl,136158.81,36158.81,17,13,4,0.7647,2.3643,2077.4,0.8411,-13.19,True,N26_sigmanormal_incl,26,normalized_range,True,0.88,test,22.0
+QQQ,C_N12_sigmarollin_excl,181271.66,81271.66,21,13,8,0.619,2.4555,3773.02,1.3381,-15.3,True,N12_sigmarollin_excl,12,rolling_range_std,False,0.98,test,0.0
+QQQ,C_N26_sigmanormal_incl,149286.33,49286.33,21,16,5,0.7619,1.2499,2440.02,0.8847,-15.71,True,N26_sigmanormal_incl,26,normalized_range,True,0.98,test,0.0
+QQQ,C_N26_sigmanormal_excl,169897.05,69897.05,21,17,4,0.8095,1.6401,3237.56,1.1749,-13.94,True,N26_sigmanormal_excl,26,normalized_range,False,0.98,test,0.0
+QQQ,C_N20_sigmanormal_incl,135303.8,35303.8,20,16,4,0.8,0.8091,2049.5,0.6862,-20.09,True,N20_sigmanormal_incl,20,normalized_range,True,0.98,test,2.0
+QQQ,C_N12_sigmarollin_incl,152512.99,52512.99,22,14,8,0.6364,1.4131,2386.95,0.9579,-20.91,False,N12_sigmarollin_incl,12,rolling_range_std,True,0.98,test,2.0
+DIA,C_N20_sigmarollin_excl,122001.7,22001.7,19,14,5,0.7368,1.0968,1256.78,0.6516,-11.98,True,N20_sigmarollin_excl,20,rolling_range_std,False,0.86,test,12.0
+DIA,C_N20_sigmarollin_incl,114346.57,14346.57,19,12,7,0.6316,1.244,806.19,0.4594,-13.01,True,N20_sigmarollin_incl,20,rolling_range_std,True,0.86,test,12.0
+DIA,C_N26_sigmanormal_excl,114791.29,14791.29,19,13,6,0.6842,0.8603,780.53,0.5758,-9.21,True,N26_sigmanormal_excl,26,normalized_range,False,0.86,test,12.0
+DIA,C_N26_sigmanormal_incl,114294.57,14294.57,19,13,6,0.6842,0.9603,844.8,0.5643,-10.33,True,N26_sigmanormal_incl,26,normalized_range,True,0.86,test,12.0
+DIA,C_N26_sigmarollin_excl,115356.03,15356.03,20,9,11,0.45,3.4239,767.8,0.4941,-13.22,False,N26_sigmarollin_excl,26,rolling_range_std,False,0.86,test,14.0
